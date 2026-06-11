@@ -1,0 +1,4 @@
+interface:
+  display_name: "1688 Product Sourcing"
+  short_description: "Source 1688 products from collage images"
+  default_prompt: "Use $1688-product-sourcing to turn a product collage into an evaluated 1688 sourcing spreadsheet and PDF."
